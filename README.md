@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=36&pause=1000&color=ffffff&center=true&vCenter=true&width=700&lines=Hello%2C+I+am+Arsyad+Irfan+Fauza+👋🏻;Software+Developer+%7C+Tech+Enthusiast;Student+Developer+Building+Cool+Things&background=06B6D4,16B0ED,06B6D4&animation=twinkling"/>
+  <img src="https://readme-typing-svg.herokuapp.com?size=36&pause=1000&color=ffffff&center=true&vCenter=true&width=700&lines=Hello%2C+I+am+Arsyad+Irfan+Fauza+👋🏻;Software+Developer%7CTech+Enthusiast;&background=06B6D4,16B0ED,06B6D4&animation=twinkling"/>
 </p>
 
 <!-- Description about me -->
